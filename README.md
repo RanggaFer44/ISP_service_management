@@ -1,3 +1,31 @@
+# ISP Service Ticket Management
+
+## Fitur
+- CRUD Service Ticket
+- Datatable dengan AJAX
+- Toggle Status Active/Inactive
+- Bulk Delete Multiple Records
+- SweetAlert Notifications
+
+## Requirements
+- PHP >= 8.1
+- MySQL
+- Composer
+
+## Installation
+1. Clone repository
+2. Run `composer install`
+3. Copy `.env.example` to `.env`
+4. Configure database in `.env`
+5. Run `php artisan key:generate`
+6. Run `php artisan serve`
+
+## Database
+- Database name: ISP
+- Table: Service_Ticket
+
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
